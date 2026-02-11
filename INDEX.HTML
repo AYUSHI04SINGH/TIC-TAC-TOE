@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Tic-Tac-Toe Championship</title>
+    <link rel="stylesheet" href="STYLE.CSS">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Tic-Tac-Toe Championship</h1>
+            <p class="subtitle">First to 10 points wins the match!</p>
+        </header>
+
+        <div class="score-board">
+            <div class="team-score team-a">
+                <div class="team-name">TEAM A (X)</div>
+                <div class="score" id="scoreA">0</div>
+            </div>
+            <div class="team-score team-b">
+                <div class="team-name">TEAM B (O)</div>
+                <div class="score" id="scoreB">0</div>
+            </div>
+        </div>
+
+        <div class="current-turn" id="currentTurn">
+            Team A's Turn (X)
+        </div>
+
+        <main class="game-board" id="gameBoard">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </main>
+
+        <div class="controls">
+            <button class="btn-reset" onclick="resetGame()">New Game</button>
+            <button class="btn-new-match" onclick="newMatch()">New Match</button>
+        </div>
+    </div>
+
+    <div class="winner-modal" id="winnerModal">
+        <div class="modal-content">
+            <div class="trophy">🏆</div>
+            <h2 class="winner-title">Champion!</h2>
+            <p class="winner-text" id="winnerText"></p>
+            <button class="btn-reset" onclick="closeModal()">Start New Match</button>
+        </div>
+    </div>
+    <script src="SCRIPT.JS"></script>
+</body>
+</html>
